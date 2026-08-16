@@ -149,7 +149,6 @@ A 3-member team project where I served as **Lead Full-Stack & API Engineer**. Fe
 
 <br/>
 
-
 ## 🏆 GitHub Trophies
 
 <div align="center">
@@ -172,6 +171,7 @@ A 3-member team project where I served as **Lead Full-Stack & API Engineer**. Fe
 
 <div align="center">
 
+<a href="https://dhruvgupta-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2E9EF7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://linkedin.com/in/dhruvgupta1075"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/DhruvGupta1075"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
